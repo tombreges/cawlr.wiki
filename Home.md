@@ -12,6 +12,11 @@ Each class begin with .cw-
 
 ***
 
+**How to use cawlr?**
+`<link rel="stylesheet" href="your_directory/cawlr/cawlr.css">`
+
+
+
 and many more will come, thank you.
 
 tombreges.
